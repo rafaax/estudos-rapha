@@ -14,6 +14,7 @@ Meus estudos de programação, organizados por linguagem. Cada pasta tem um READ
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native" title="React Native" height="24"> &nbsp;**[react-native](react-native)**
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" height="24"> &nbsp;**[react](react)**
 - <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="Ruby" title="Ruby" height="24"> &nbsp;**[ruby](ruby)**
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" height="24"> &nbsp;**[linux](linux)**
 
 ## Observações
 
